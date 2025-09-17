@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "FontAwesome";
+  src: url(Fonts/BitcountGridDouble-ExtraLight.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+.loading_box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  height: 100vh;
+  background-color: #1a1a1a;
+}
+.loading_box {
+  position: relative;
+  border: 2px solid #262626;
+  width: 200px;
+  height: 200px;
+  background-color: #262626;
+  border-radius: 100%;
+  font-family: fontawesome;
+  color: white;
+  font-size: 25px;
+  text-shadow: #fff 0px 0px 5px, #fff 0px 0px 10px, #fff 0px 0px 15px,
+    #ff2d95 0px 0px 20px, #ff2d95 0px 0px 30px, #ff2d95 0px 0px 40px,
+    #ff2d95 0px 0px 50px, #ff2d95 0px 0px 75px,
+    0px 17px 0px rgba(206, 89, 55, 0.41);
+  animation: ring 6s ease-in infinite, heart 6s ease-in-out infinite;
+}
+.loading_box::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  width: 208px;
+  height: 208px;
+  border-radius: 50%;
+  background: conic-gradient(#ff2d95, #262626, #262626, #ff2d95);
+  z-index: -1;
+  animation: rotate 2s linear infinite;
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes heart {
+  0% {
+    font-size: 40px;
+  }
+  50% {
+    font-size: 30px;
+  }
+  100% {
+    font-size: 40px;
+  }
+}
